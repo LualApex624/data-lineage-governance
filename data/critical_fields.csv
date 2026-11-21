@@ -1,0 +1,8 @@
+champ,importance,risque,controle
+trade_id,Critique,Doublons / transaction non identifiable,Présent + unique (CP1)
+trade_date,Critique,Erreur de reporting (mauvais jour),Présent (CP1) + ligne présente au DWH (CP3)
+amount,Critique,Mauvaise valorisation,Présent (CP1) + inchangé après ETL (CP2)
+currency,Critique,Erreur de conversion,Présente + code valide (CP1) + inchangée après ETL (CP2)
+counterparty,Moyenne,Mauvaise attribution du risque,Non contrôlé dans ce projet
+trading_desk,Moyenne,Mauvaise attribution à une équipe,Non contrôlé dans ce projet
+description,Faible,Information manquante,Aucun contrôle (information non bloquante)
