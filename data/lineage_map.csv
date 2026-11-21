@@ -1,0 +1,9 @@
+champ,source (src_trades),transformation ETL (stg_trades),chargement DWH (dwh_trades),reporting (rpt_daily_positions)
+row_id,numéro de ligne du fichier,conservé tel quel,conservé tel quel,non repris (agrégé)
+trade_id,saisi par le trader,conservé tel quel,conservé tel quel,non repris (agrégé)
+trade_date,saisie par le trader,conservée telle quelle,"conservée ; ligne rejetée si vide",clé de regroupement
+amount,saisi par le trader,conservé tel quel,conservé tel quel,somme par date et devise (total_amount)
+currency,saisie par le trader,conservée telle quelle,conservée telle quelle,clé de regroupement
+counterparty,saisie par le trader,conservée telle quelle,conservée telle quelle,non repris
+trading_desk,saisie par le trader,conservée telle quelle,conservée telle quelle,non repris
+description,saisie libre,conservée telle quelle,conservée telle quelle,non repris
