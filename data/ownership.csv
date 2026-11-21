@@ -1,0 +1,6 @@
+layer,element,owner,contact
+Source,Données de transaction,Trading Operations,trading-ops@bank.example
+Integration,Extraction et transformation (ETL),IT / Data Engineering,data-engineering@bank.example
+Data Warehouse,Stockage et chargement,IT / Data Engineering,data-engineering@bank.example
+Reporting,Reporting final,Reporting Team,reporting@bank.example
+Controls,Contrôle qualité et KPI,Data Quality Team,data-quality@bank.example

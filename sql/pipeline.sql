@@ -4,6 +4,16 @@
 -- NB : l'ETL et le chargement contiennent VOLONTAIREMENT deux bugs et un comportement
 -- risqué. Ils servent à montrer que les points de contrôle les détectent.
 
+-- step: 0_ownership
+-- Gouvernance : qui est responsable de chaque couche (chargée depuis data/ownership.csv).
+DROP TABLE IF EXISTS ownership;
+CREATE TABLE ownership (
+    layer   TEXT PRIMARY KEY,
+    element TEXT,
+    owner   TEXT,
+    contact TEXT
+);
+
 -- step: 1_source
 -- Couche 1 : copie fidèle de ce que le Trading System envoie.
 -- row_id = clé technique de lineage (numéro de ligne du fichier), conservée dans toutes les couches.

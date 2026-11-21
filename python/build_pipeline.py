@@ -8,6 +8,7 @@ import sqlite3
 from common import DB_PATH, ROOT, read_blocks
 
 SOURCE_CSV = ROOT / "data" / "source_trades.csv"
+OWNERSHIP_CSV = ROOT / "data" / "ownership.csv"
 
 
 def load_source(conn):
@@ -25,11 +26,20 @@ def load_source(conn):
     conn.executemany("INSERT INTO src_trades VALUES (?,?,?,?,?,?,?,?)", rows)
 
 
+def load_ownership(conn):
+    """Charge data/ownership.csv : le responsable de chaque couche."""
+    with OWNERSHIP_CSV.open(encoding="utf-8") as f:
+        rows = [(r["layer"], r["element"], r["owner"], r["contact"]) for r in csv.DictReader(f)]
+    conn.executemany("INSERT INTO ownership VALUES (?,?,?,?)", rows)
+
+
 def main():
     DB_PATH.unlink(missing_ok=True)
     conn = sqlite3.connect(DB_PATH)
     steps = dict(read_blocks("pipeline.sql", "step"))
 
+    conn.executescript(steps["0_ownership"])
+    load_ownership(conn)
     conn.executescript(steps["1_source"])
     load_source(conn)
     for name in ["2_staging_etl", "3_data_warehouse", "4_reporting"]:
