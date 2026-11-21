@@ -1,0 +1,5 @@
+kpi,value,unit
+Data Completeness Rate,99.09,%
+Data Error Rate,12.87,%
+Issue Resolution Time,3.5,jours
+Outstanding Issues,16,anomalies

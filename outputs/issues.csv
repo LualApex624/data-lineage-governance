@@ -1,0 +1,43 @@
+issue_id,control_point,control_name,layer,owner,row_id,trade_id,field,detail,detected_date,status,resolved_date
+1,CP1,mandatory_fields,Source,Trading Operations,34,TRD0034,trade_date,Champ obligatoire manquant,2026-11-18,Closed,2026-11-20
+2,CP1,mandatory_fields,Source,Trading Operations,38,TRD0038,amount,Champ obligatoire manquant,2026-11-16,Open,
+3,CP1,mandatory_fields,Source,Trading Operations,45,TRD0045,currency,Champ obligatoire manquant,2026-11-16,Closed,2026-11-19
+4,CP1,mandatory_fields,Source,Trading Operations,70,TRD0070,amount,Champ obligatoire manquant,2026-11-20,Closed,2026-11-22
+5,CP1,mandatory_fields,Source,Trading Operations,89,TRD0089,amount,Champ obligatoire manquant,2026-11-19,Closed,2026-11-23
+6,CP1,mandatory_fields,Source,Trading Operations,164,TRD0164,currency,Champ obligatoire manquant,2026-11-16,Closed,2026-11-21
+7,CP1,mandatory_fields,Source,Trading Operations,178,TRD0178,trade_date,Champ obligatoire manquant,2026-11-20,Open,
+8,CP1,mandatory_fields,Source,Trading Operations,228,TRD0228,currency,Champ obligatoire manquant,2026-11-20,Closed,2026-11-21
+9,CP1,mandatory_fields,Source,Trading Operations,232,TRD0232,amount,Champ obligatoire manquant,2026-11-19,Open,
+10,CP1,mandatory_fields,Source,Trading Operations,278,,trade_id,Champ obligatoire manquant,2026-11-16,Open,
+11,CP1,mandatory_fields,Source,Trading Operations,282,,trade_id,Champ obligatoire manquant,2026-11-18,Closed,2026-11-22
+12,CP1,duplicate_trade_id,Source,Trading Operations,301,TRD0264,trade_id,Doublon : trade_id déjà reçu à la ligne 264,2026-11-16,Closed,2026-11-21
+13,CP1,duplicate_trade_id,Source,Trading Operations,302,TRD0074,trade_id,Doublon : trade_id déjà reçu à la ligne 74,2026-11-17,Closed,2026-11-18
+14,CP1,duplicate_trade_id,Source,Trading Operations,303,TRD0049,trade_id,Doublon : trade_id déjà reçu à la ligne 49,2026-11-17,Closed,2026-11-20
+15,CP1,valid_currency,Source,Trading Operations,149,TRD0149,currency,Code devise inconnu : EUU,2026-11-16,Closed,2026-11-21
+16,CP1,valid_currency,Source,Trading Operations,154,TRD0154,currency,Code devise inconnu : US$,2026-11-17,Closed,2026-11-21
+17,CP2,amount_unchanged,Integration,IT / Data Engineering,5,TRD0005,amount,Montant altéré par l'ETL : 1707850.08 -> 170785008.0,2026-11-19,Closed,2026-11-22
+18,CP2,amount_unchanged,Integration,IT / Data Engineering,28,TRD0028,amount,Montant altéré par l'ETL : 2121458.32 -> 212145832.0,2026-11-19,Closed,2026-11-22
+19,CP2,amount_unchanged,Integration,IT / Data Engineering,102,TRD0102,amount,Montant altéré par l'ETL : 3773623.69 -> 377362369.0,2026-11-17,Open,
+20,CP2,amount_unchanged,Integration,IT / Data Engineering,122,TRD0122,amount,Montant altéré par l'ETL : 4754879.03 -> 475487903.0,2026-11-16,Closed,2026-11-21
+21,CP2,amount_unchanged,Integration,IT / Data Engineering,133,TRD0133,amount,Montant altéré par l'ETL : 3305536.4 -> 330553640.0,2026-11-19,Open,
+22,CP2,amount_unchanged,Integration,IT / Data Engineering,170,TRD0170,amount,Montant altéré par l'ETL : 1880457.04 -> 188045704.0,2026-11-18,Open,
+23,CP2,amount_unchanged,Integration,IT / Data Engineering,199,TRD0199,amount,Montant altéré par l'ETL : 1033975.82 -> 103397582.0,2026-11-16,Closed,2026-11-21
+24,CP2,amount_unchanged,Integration,IT / Data Engineering,264,TRD0264,amount,Montant altéré par l'ETL : 2099117.53 -> 209911753.0,2026-11-18,Open,
+25,CP2,amount_unchanged,Integration,IT / Data Engineering,301,TRD0264,amount,Montant altéré par l'ETL : 2099117.53 -> 209911753.0,2026-11-19,Open,
+26,CP2,currency_unchanged,Integration,IT / Data Engineering,17,TRD0017,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-16,Closed,2026-11-21
+27,CP2,currency_unchanged,Integration,IT / Data Engineering,35,TRD0035,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-18,Closed,2026-11-21
+28,CP2,currency_unchanged,Integration,IT / Data Engineering,66,TRD0066,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-20,Closed,2026-11-24
+29,CP2,currency_unchanged,Integration,IT / Data Engineering,85,TRD0085,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-19,Open,
+30,CP2,currency_unchanged,Integration,IT / Data Engineering,95,TRD0095,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-18,Closed,2026-11-22
+31,CP2,currency_unchanged,Integration,IT / Data Engineering,113,TRD0113,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-16,Open,
+32,CP2,currency_unchanged,Integration,IT / Data Engineering,144,TRD0144,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-18,Closed,2026-11-24
+33,CP2,currency_unchanged,Integration,IT / Data Engineering,187,TRD0187,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-19,Open,
+34,CP2,currency_unchanged,Integration,IT / Data Engineering,241,TRD0241,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-18,Open,
+35,CP2,currency_unchanged,Integration,IT / Data Engineering,254,TRD0254,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-18,Closed,2026-11-20
+36,CP2,currency_unchanged,Integration,IT / Data Engineering,255,TRD0255,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-19,Closed,2026-11-20
+37,CP2,currency_unchanged,Integration,IT / Data Engineering,265,TRD0265,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-18,Open,
+38,CP2,currency_unchanged,Integration,IT / Data Engineering,288,TRD0288,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-19,Open,
+39,CP2,currency_unchanged,Integration,IT / Data Engineering,293,TRD0293,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-19,Closed,2026-11-20
+40,CP2,currency_unchanged,Integration,IT / Data Engineering,296,TRD0296,currency,Devise altérée par l'ETL : CHF -> EUR,2026-11-19,Closed,2026-11-24
+41,CP3,no_lost_rows,Data Warehouse,IT / Data Engineering,34,TRD0034,row,Ligne présente en staging mais absente du DWH,2026-11-17,Open,
+42,CP3,no_lost_rows,Data Warehouse,IT / Data Engineering,178,TRD0178,row,Ligne présente en staging mais absente du DWH,2026-11-18,Closed,2026-11-24

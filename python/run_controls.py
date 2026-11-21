@@ -5,10 +5,9 @@ Usage :  python3 python/run_controls.py
 import random
 from datetime import date, timedelta
 
-from common import connect, read_blocks
+from common import AS_OF, connect, read_blocks
 
 SEED = 7
-AS_OF = date(2026, 11, 24)       # date d'arrêté (simulée) pour le suivi des anomalies
 FIRST_DETECTION_DAY = date(2026, 11, 16)
 
 rng = random.Random(SEED)
