@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Base SQLite régénérée par python/build_pipeline.py
+lineage.db
