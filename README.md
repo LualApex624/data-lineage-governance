@@ -1,6 +1,6 @@
-# Data Lineage & Governance — Portfolio Case Study
+# Data Lineage & Governance Portfolio Case Study
 
-**SQL · Python · SQLite** — Projet de gouvernance des données pour le reporting quotidien
+**SQL · Python · SQLite** Projet de gouvernance des données pour le reporting quotidien
 des positions financières d'une banque (données fictives).
 
 > **Question centrale** : d'où viennent les données, comment circulent-elles, et **qui est
